@@ -3,9 +3,10 @@ import SwiftUI
 struct ContentView: View {
     var body: some View {
         VStack(spacing: 12) {
-            Text("Hello, World!")
+            Text("Sample App")
                 .font(.largeTitle)
                 .fontWeight(.semibold)
+                .foregroundStyle(.blue)
 
             Text("Welcome to SwiftUI")
                 .font(.headline)
